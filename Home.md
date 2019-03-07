@@ -34,3 +34,7 @@ mvn surefire:test -Dtest=WineAppCucumber -Dsaucelabs.url=http://serenitylabs:xxx
 
 https://saucelabs.com/rest/v1/storage/serenitylabs/WordPress.zip?overwrite=true --data-binary /serenity-appium/src/test/java/integration/resources/
 
+https://github.com/serenity-bdd/serenity-core/tree/master/serenity-junit/src/test/java/net/serenitybdd/junit/runners/integration
+
+https://github.com/serenity-bdd/serenity-core/tree/master/serenity-core/src/test/java/net/thucydides/core/pages/integration
+
